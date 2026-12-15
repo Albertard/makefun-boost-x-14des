@@ -17,7 +17,7 @@ Filled in once the quotes are published.
 | # | My post | make.fun post answered |
 |---|---------|------------------------|
 | 1 | https://x.com/ALCrypto22/status/2132696005531594780 | https://x.com/makefunai/status/2131609664681083027 |
-| 2 | https://x.com/ALCrypto22/status/2132696189756805322 | https://x.com/makefunai/status/2131489503575740727 |
+| 2 | https://x.com/ALCrypto22/status/2132696191112822973 | https://x.com/makefunai/status/2131489503575740727 |
 | 3 | https://x.com/ALCrypto22/status/2132696381580313039 | https://x.com/makefunai/status/2130763312912814529 |
 | 4 | https://x.com/ALCrypto22/status/2132696593975665102 | https://x.com/makefunai/status/2130763620006973748 |
 

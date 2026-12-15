@@ -9,6 +9,6 @@
 | # | Quote post | Target answered | Play code |
 |---|------------|-----------------|-----------|
 | 1 | https://x.com/ALCrypto22/status/2132696005531594780 | https://x.com/makefunai/status/2131609664681083027 | makefun-mango-river-violin |
-| 2 | https://x.com/ALCrypto22/status/2132696189756805322 | https://x.com/makefunai/status/2131489503575740727 | makefun-axle-salad-arbor |
+| 2 | https://x.com/ALCrypto22/status/2132696191112822973 | https://x.com/makefunai/status/2131489503575740727 | makefun-axle-salad-arbor |
 | 3 | https://x.com/ALCrypto22/status/2132696381580313039 | https://x.com/makefunai/status/2130763312912814529 | makefun-easel-slate-gallery |
 | 4 | https://x.com/ALCrypto22/status/2132696593975665102 | https://x.com/makefunai/status/2130763620006973748 | makefun-hornet-sloth-burrito |
